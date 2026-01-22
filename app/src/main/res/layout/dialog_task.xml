@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/dialog_bg">
+
+    <TextView
+        android:id="@+id/dialogTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#F9FAFB"
+        android:gravity="center"
+        android:paddingBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/titleInput"
+        android:hint="Title"
+        android:textColor="#F9FAFB"
+        android:textColorHint="#D1D5DB"
+        android:textSize="16sp"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:padding="12dp"
+        android:backgroundTint="#3B82F6"
+        android:layout_marginBottom="16dp"
+        android:inputType="textCapWords"
+        android:imeOptions="actionNext"/>
+
+    <EditText
+        android:id="@+id/descInput"
+        android:hint="Description"
+        android:textColor="#F9FAFB"
+        android:textColorHint="#D1D5DB"
+        android:textSize="14sp"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:padding="12dp"
+        android:backgroundTint="#3B82F6"
+        android:layout_marginBottom="16dp"
+        android:minLines="2"
+        android:inputType="textMultiLine"/>
+
+    <Spinner
+        android:id="@+id/prioritySpinner"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:padding="12dp"
+        android:backgroundTint="#3B82F6"
+        android:layout_marginBottom="24dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/cancel"
+            android:text="Cancel"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#6B7280"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="56dp"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"/>
+
+        <Space
+            android:layout_width="16dp"
+            android:layout_height="wrap_content" />
+
+        <Button
+            android:id="@+id/save"
+            android:text="Save"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#22C55E"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="56dp"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"/>
+    </LinearLayout>
+</LinearLayout>
